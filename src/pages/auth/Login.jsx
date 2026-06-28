@@ -82,9 +82,9 @@ const Login = () => {
             Don&apos;t have an account? <Link to="/register">Register here</Link>
           </p>
 
-          <div className="demo-credentials">
+          {/* <div className="demo-credentials">
             <p><strong>Admin Demo:</strong> admin@gmail.com / 123456</p>
-          </div>
+          </div> */}
         </div>
       </div>
     </>

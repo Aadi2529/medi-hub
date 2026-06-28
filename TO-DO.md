@@ -1,8 +1,0 @@
-- [ ] Fix admin credentials in src/utils/constants.js
-- [ ] Fix Register page (src/pages/auth/Register.jsx)
-- [ ] Implement appointmentService.js
-- [ ] Implement user pages: Home, BookAppointment, History, Profile
-- [ ] Implement Edit Doctor in ManageDoctors (src/pages/admin/ManageDoctors.jsx)
-- [ ] Update routes in src/routes/AppRoutes.jsx to include /user/book, /user/history, /user/profile
-- [ ] Update Navbar links + role-based nav
-- [ ] Run dev server and verify flows
