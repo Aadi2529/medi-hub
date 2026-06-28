@@ -1,0 +1,73 @@
+/* Appointments.css */
+
+.patient-name-cell {
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+.reason-text {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.4;
+  display: block;
+  max-width: 250px;
+  white-space: normal;
+  word-wrap: break-word;
+}
+
+/* Status dropdown styles inside table */
+.status-select {
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  outline: none;
+  transition: all 160ms ease;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23333' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'%3E%3C/path%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 28px;
+}
+
+.status-select-pending {
+  background-color: #fef3c7;
+  color: #d97706;
+  border-color: #fde68a;
+}
+
+.status-select-pending:focus {
+  box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.2);
+}
+
+.status-select-confirmed {
+  background-color: #dbeafe;
+  color: #2563eb;
+  border-color: #bfdbfe;
+}
+
+.status-select-confirmed:focus {
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.status-select-completed {
+  background-color: #dcfce7;
+  color: #16a34a;
+  border-color: #bbf7d0;
+}
+
+.status-select-completed:focus {
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.2);
+}
+
+.status-select-cancelled {
+  background-color: #fee2e2;
+  color: #dc2626;
+  border-color: #fecaca;
+}
+
+.status-select-cancelled:focus {
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.2);
+}

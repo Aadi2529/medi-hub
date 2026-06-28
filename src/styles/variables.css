@@ -1,0 +1,18 @@
+:root {
+  --primary: #2563eb;
+  --secondary: #0f172a;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0b1220;
+  --muted: #5b6b7f;
+  --border: rgba(15, 23, 42, 0.12);
+  --shadow: 0 10px 30px rgba(2, 6, 23, 0.08);
+  --shadow-soft: 0 6px 18px rgba(2, 6, 23, 0.08);
+  --radius: 10px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
